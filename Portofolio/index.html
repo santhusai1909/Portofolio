@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .header-section {
+            background-color: papayawhip;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 2rem 0;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-padding {
+            padding: 3rem 0; /* Reduced the top and bottom padding */
+        }
+
+        .section-title {
+            font-weight: bold;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #333;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            border: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+            border-radius: 1rem;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .list-group-item {
+            border: none;
+            padding-left: 0;
+        }
+
+        .progress-bar {
+            border-radius: 0.5rem;
+        }
+
+        .icon-link {
+            font-size: 1.5rem;
+            transition: color 0.2s;
+        }
+
+        .icon-link:hover {
+            color: #0d6efd !important;
+        }
+
+        .footer-section {
+            background-color: #343a40;
+            color: #f8f9fa;
+        }
+        
+        .projects-section .card {
+            height: 100%;
+        }
+        
+        .projects-section .card-body {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .projects-section .card-body .mt-auto {
+            margin-top: auto;
+        }
+
+        @media (max-width: 576px) {
+            .header-section .text-sm-start {
+                text-align: center !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-section text-center text-sm-start">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-sm-auto mb-4 mb-sm-0">
+                    <img src="WhatsApp Image .jpg" alt="Your Photo" class="img-fluid rounded-circle profile-photo">
+                </div>
+                <div class="col-sm">
+                    <h1 class="display-4 fw-bold">Beerappagari Santhosh Sai</h1>
+                    <p class="lead">FullStack Java Developer</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-full">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="lead">
+                        Hello! I  am a dedicated Software Engineer with a solid academic background and a passion for technology. 
+                        I graduated with a Bachelor of Technology in Electrical and Electronics Engineering from Srinivasa Ramanujan 
+                        Institute of Technology in 2024. Combined with my expertise in Core Java. drives my commitment to managing and 
+                        enhancing mission-critical development and production systems to improve platform 
+                         reliability, uptime, and security.I am passionate aspiring web developer with a keen interest in 
+                         creating dynamic and user-friendly websites. I enjoy solving complex problems and am always eager to learn new 
+                         technologies and frameworks. My goal is to build innovative and impactful digital experiences.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Education Details</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Bachelor of Technology in Electrical and Electronics Engineering</h5>
+                            <h6 class="card-text"> Srinivasa Ramanujan Institute of Technology| 2020 - 2024</h6>
+                            <p class="card-text">CGPA - 8.13/10.0</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-padding">
+    <div class="container">
+        <h2 class="section-title text-center">Skills</h2>
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Front-End</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-filetype-html me-2 text-primary"></i>HTML</li>
+                            <li><i class="bi bi-filetype-css me-2 text-primary"></i>CSS</li>
+                            <li><i class="bi bi-bootstrap me-2 text-primary"></i>Bootstrap</li>
+                            <li><i class="bi bi-filetype-js me-2 text-primary"></i>JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+    <div class="card h-100">
+        <div class="card-body">
+            <h5 class="card-title fw-bold">Back-End</h5>
+            <ul class="list-unstyled">
+                <li><i class="bi bi-filetype-java me-2 text-success"></i>Core Java</li>
+                <li><i class="bi bi-database-fill-check me-2 text-success"></i>JDBC</li>
+                <li><i class="bi bi-fire me-2 text-success"></i>Hibernate</li>
+                <li><i class="bi bi-stars me-2 text-success"></i>Spring Boot</li>
+                <li><i class="bi bi-diagram-3-fill me-2 text-success"></i>Microservices</li>
+                <li><i class="bi bi-lightning-charge-fill me-2 text-success"></i>Kafka</li>
+            </ul>
+        </div>
+    </div>
+</div>
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Databases</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-database me-2 text-danger"></i>MySQL</li>
+                            <li><i class="bi bi-database me-2 text-danger"></i>SQL Plus</li>
+                            <li><i class="bi bi-database me-2 text-danger"></i>MongoDB</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Dev Tools</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-git me-2 text-warning"></i>Git</li>
+                            <li><i class="bi bi-github me-2 text-warning"></i>GitHub</li>
+                            <li><i class="bi bi-git me-2 text-warning"></i>GitLab</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="projects" class="section-padding bg-light projects-section">
+        <div class="container">
+            <h2 class="section-title text-center">Projects</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card">
+                        <img src="IoT.png" class="card-img-top" alt="Project 1">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">IoT Based Automatic Accident Detection and Rescue System </h5>
+                            <p class="card-text">The system automates accident detection using sensors and ensures quick emergency response by notifying 
+                                                authorities and nearby medical services, contributing to a safer and more connected transportation ecosystem.</p>
+                            <div class="mt-auto">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card">
+                        <img src="task.png" class="card-img-top" alt="Project 2">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Task Management App</h5>
+                            <p class="card-text">A responsive task management application using HTML, CSS, and JavaScript. Users can add, edit, and delete tasks with a simple interface.</p>
+                            <div class="mt-auto">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card">
+                        <img src="porto.png" class="card-img-top" alt="Project 3">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Portfolio Website</h5>
+                            <p class="card-text">A personal portfolio site designed with a modern and clean aesthetic using Bootstrap 5. It showcases skills, projects, and contact information.</p>
+                            <div class="mt-auto">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="internships" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Internships</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">TCS ION Career Edge Young Professional Course</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">TCS ION | Summer 2024</h6>
+                            <p class="card-text">Completed the TCS ION Career Edge Young Professional Course to develop foundational soft skills and gain insights into professional workplace etiquette. This training prepared me for a career-focused environment by enhancing my communication and teamwork abilities.</p>
+                        </div>
+                    </div>
+                     <div class="card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">FUNDAMENTAL’S JAVA PROGRAMMING</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Bytexl platform | Summer 2023</h6>
+                            <p class="card-text">Successfully finished a Java Programming fundamentals course on the Bytexl platform, acquiring hands-on experience in core Java concepts. This practical training strengthened my coding skills and understanding of object-oriented programming.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Extracurricular Activities</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">National Service Scheme</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">University National Service Scheme | 2021 - 2024</h6>
+                            <p class="card-text">Participated in a week-long National Service Scheme (NSS) camp, contributing to community development through volunteering and social work activities. Gained valuable skills in teamwork, leadership, and social responsibility by engaging in impactful projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Contact Me</h2>
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <p class="lead">Feel free to get in touch with me!</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-phone me-2 text-primary"></i> <a href="tel:+1234567890" class="text-decoration-none text-dark">+91 7075869273</a></li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2 text-primary"></i> <a href="mailto:your.email@example.com" class="text-decoration-none text-dark">santhoshsaibeerappagari@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer-section text-center py-4">
+        <div class="container">
+            <a href="https://github.com/santhusai1909" class="text-white mx-3 icon-link"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/Santhoshsaibeerappagari" class="text-white mx-3 icon-link"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white mx-3 icon-link"><i class="bi bi-file-earmark-person"></i></a>
+            <p class="mt-3 mb-0">&copy; 2025 Santhosh Sai. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
